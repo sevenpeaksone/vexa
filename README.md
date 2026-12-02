@@ -7,12 +7,12 @@
 위키링크로 연결되는 마크다운 에디터에 *LLM Wiki 워크플로우*를 결합했습니다.
 당신은 소스를 모으고 질문하고, LLM 은 요약·교차참조·북키핑을 맡습니다.
 
-![version](https://img.shields.io/badge/version-0.9.12-blue)
+![version](https://img.shields.io/badge/version-0.9.13-blue)
 ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)
 ![license](https://img.shields.io/badge/license-Proprietary-red)
 ![stack](https://img.shields.io/badge/Tauri%202%20%2B%20Svelte%205-orange)
 
-[다운로드](#-다운로드) · [주요 기능](#-주요-기능) · [LLM Wiki](#-llm-wiki-워크플로우) · [단축키](#-단축키) · [라이선스](#-라이선스--이용-조건)
+[다운로드](#-다운로드) · [주요 기능](#-주요-기능) · [LLM Wiki](#-llm-wiki-워크플로우) · [단축키](#-단축키) · [라이선스](#-라이선스--이용-조건) · [**English**](#-english)
 
 </div>
 
@@ -25,7 +25,7 @@
 | 플랫폼 | 파일 | 비고 |
 |--------|------|------|
 | **Windows** | `Vexa_x.x.x_x64-setup.exe` (NSIS) | Windows 10/11 |
-| **macOS** | `Vexa_x.x.x_aarch64.dmg` | Apple Silicon |
+| **macOS** | `Vexa_x.x.x_aarch64.dmg` | Apple Silicon · Apple 공증 |
 
 > **Windows 설치 경고가 뜨면** — Windows 설치 파일은 아직 코드서명이 되어 있지 않아 처음 받을 때 경고가 뜰 수 있습니다. 브라우저가 "흔히 다운로드되지 않는 파일"이라고 하면 **유지** 를, 설치 파일을 열 때 **"Windows의 PC 보호"** 창이 뜨면 **추가 정보 → 실행** 을 누르세요.
 
@@ -144,6 +144,44 @@ _wiki/     ← Layer 2: LLM 이 작성·유지 (요약·엔티티·개념·분�
 > ⚠️ 본 섹션은 요약입니다. 정식 약관은 [`LICENSE`](LICENSE) (EULA) 가 우선합니다.
 > 포함된 제3자 오픈소스 구성요소의 라이선스 고지: [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt)
 > 라이선스 · 배포 · 제휴 문의: **sevenpeaksOne@gmail.com**
+
+---
+
+## 🌐 English
+
+**Vexa is a local-first Markdown knowledge tool with a built-in LLM Wiki workflow.** You collect sources and ask questions; the LLM you connect handles summaries, cross-references and bookkeeping.
+
+### Download
+
+Get the latest version from the [**Releases**](https://github.com/sevenpeaksone/vexa/releases) page.
+
+| Platform | File | Notes |
+|----------|------|-------|
+| **Windows** | `Vexa_x.x.x_x64-setup.exe` (NSIS) | Windows 10/11 |
+| **macOS** | `Vexa_x.x.x_aarch64.dmg` | Apple Silicon, notarized by Apple |
+
+> **If Windows shows a warning** — the Windows installer is not code-signed yet. If your browser says the file is not commonly downloaded, choose **Keep**. If **"Windows protected your PC"** appears, click **More info → Run anyway**.
+
+> After installing, **open a vault (a folder of Markdown files)** to start. Your notes stay on your computer as Markdown files. The AI features (off by default) send text only to the LLM provider you configure, and only when you turn them on and use them. Git sync sends only to the remote you choose.
+
+### Highlights
+- CodeMirror 6 editor with live preview, `[[wikilinks]]` with autocomplete and hover preview, KaTeX math, Mermaid diagrams, callouts
+- Backlinks, graph view, tags, outline, properties (frontmatter)
+- Tabs and split view, workspaces, quick open, command palette, bookmarks, daily notes, templates, calendar
+- AI assistant (off by default; connect your own LLM — an API key or local Ollama), read-aloud, Marp slides, plugins
+- Journal with a password UI lock (argon2; the files stay plain Markdown and are not encrypted), Git sync helper, web clipper, HTML/PDF export
+- Themes, custom fonts and shortcuts; UI in Korean, English, Japanese, Simplified and Traditional Chinese
+
+### LLM Wiki workflow
+`_raw/` holds your original sources (never changed), `_wiki/` holds pages the LLM writes and maintains, and `_wiki/AGENTS.md` defines the schema. **Ingest** turns a new source into summary pages and updates related pages, **Query** answers from the wiki with citations and can pin good answers as new pages, and **Lint** reports contradictions, orphan pages and stale claims.
+
+### Shortcuts
+The shortcut table above applies to both platforms. On macOS use `⌘` instead of `Ctrl` (for example `⌘P`); find and replace is `⌥⌘F`. Shortcuts can be changed in Settings (`Ctrl+,`).
+
+### License
+**© 2026 7peaks. All Rights Reserved.** Vexa is **proprietary software**, not open source. You may use official builds from the Releases page for personal use and keep one backup copy. Without prior written permission, you may not copy, redistribute, resell, rent or share it; impersonate official builds or use the Vexa name, logo or branding; make, use or distribute cracks or license workarounds; or reverse engineer, decompile or disassemble it (except to the extent applicable law mandatorily permits this and it cannot be waived by contract).
+
+> This is a summary; the full terms in [`LICENSE`](LICENSE) (EULA) prevail. Third-party open source notices: [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt). Contact: **sevenpeaksOne@gmail.com**
 
 ---
 
