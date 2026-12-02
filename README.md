@@ -1,6 +1,10 @@
 <div align="center">
 
+**🌐 [English](#-english) · [한국어](#-다운로드)**
+
 # Vexa
+
+**A local-first Markdown knowledge tool with a built-in LLM Wiki workflow** — [read in English ↓](#-english)
 
 **LLM Wiki 워크플로우를 품은 로컬 우선 마크다운 지식 관리 도구**
 
