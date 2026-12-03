@@ -11,7 +11,7 @@
 위키링크로 연결되는 마크다운 에디터에 *LLM Wiki 워크플로우*를 결합했습니다.
 당신은 소스를 모으고 질문하고, LLM 은 요약·교차참조·북키핑을 맡습니다.
 
-![version](https://img.shields.io/badge/version-0.9.13-blue)
+![version](https://img.shields.io/badge/version-0.9.14-blue)
 ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)
 ![license](https://img.shields.io/badge/license-Proprietary-red)
 ![stack](https://img.shields.io/badge/Tauri%202%20%2B%20Svelte%205-orange)
